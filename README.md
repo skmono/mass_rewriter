@@ -30,7 +30,7 @@ Before you can rewrite anything, you need to load your source text. You have two
 ### Load Plain Text File (Tab: 'Text')
 
 *   **Input File (`inputfile_text_drop`):**
-    *   **How to Use:** Select your `.txt` file from the "Input file" dropdown. The list automatically populates with `.txt` files found in `extensions/mass_rewritter/inputs/`. Click the refresh button (🔄) if you've added new files.
+    *   **How to Use:** Select your `.txt` file from the "Input file" dropdown. The list automatically populates with `.txt` files found in `extensions/mass_rewriter/inputs/`. Click the refresh button (🔄) if you've added new files.
     *   **Action:** After selecting your file, click the **"Load" button**.
     *   **What it Does:** This loads the text file into memory, splitting it into individual "blocks" based on the "Block split" setting.
 *   **Block split (`gr_par_split`):**
@@ -39,7 +39,7 @@ Before you can rewrite anything, you need to load your source text. You have two
 ### Load JSON File (Tab: 'JSON')
 
 *   **Input File (`inputfile_text_drop_JSON`):**
-    *   **How to Use:** Select your `.json` file from this dropdown. The list will populate with `.json` files from `extensions/mass_rewritter/inputs/`.
+    *   **How to Use:** Select your `.json` file from this dropdown. The list will populate with `.json` files from `extensions/mass_rewriter/inputs/`.
 *   **JSON Operation (`gr_JSONType`):**
     *   **How to Use:** This is the most crucial setting for JSON. It tells the tool exactly how to process your data. Select one of the four unambiguous operations.
     *   **Action:** After selecting the file and JSON Operation, click the **"Load JSON" button**.
