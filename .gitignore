@@ -1,0 +1,3 @@
+# Keep local inputs, outputs, and other new files out of the fork by default.
+*
+!/.gitignore
